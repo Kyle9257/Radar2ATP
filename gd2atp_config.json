@@ -1,0 +1,62 @@
+{
+    "radar_translation": [
+        0.0,
+        1.0,
+        0.0
+    ],
+    "radar_rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "imu_translation": [
+        0.3,
+        -0.5,
+        -0.45
+    ],
+    "imu_rotation_deg": [
+        0.0,
+        0.0,
+        90.0
+    ],
+    "target_radar": [
+        0.0,
+        4.0,
+        2.0
+    ],
+    "vehicle_size": {
+        "length": 4.0,
+        "width": 2.0,
+        "height": 0.6
+    },
+    "device_size": {
+        "length": 1.6,
+        "width": 1.8,
+        "height": 0.8
+    },
+    "radar_size": {
+        "length": 0.2,
+        "width": 0.2,
+        "height": 0.2
+    },
+    "imu_size": {
+        "length": 0.2,
+        "width": 0.2,
+        "height": 0.2
+    },
+    "atp_size": {
+        "length": 0.4,
+        "width": 0.4,
+        "height": 0.4
+    },
+    "vehicle_translation": [
+        0.0,
+        0.0,
+        -1.5
+    ],
+    "vehicle_rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+    ]
+}
